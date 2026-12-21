@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2026 FC 티라노 연말 송년회 기념관</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        jua: ['"Jua"', 'sans-serif'],
+                        gowun: ['"Gowun Dodum"', 'sans-serif'],
+                    },
+                    colors: {
+                        dino: {
+                            cream: '#FFFDF7',
+                            brown: '#4A3B32',
+                            mint: '#7ED6C1',
+                            mintLight: '#E8F9F4',
+                            coral: '#FF8A93',
+                            coralLight: '#FFF0F1',
+                            yellow: '#FFE082',
+                            yellowLight: '#FFF9E5',
+                            lavender: '#C9B8FF',
+                            lavenderLight: '#F3F0FF',
+                            sky: '#8AD0FF',
+                            skyLight: '#ECF7FF',
+                            green: '#1B4332',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html, body {
+            font-family: 'Gowun Dodum', sans-serif;
+            color: #4A3B32;
+            background-color: #FFF6E9;
+            background-image:
+                radial-gradient(#FFD8BE 1.8px, transparent 1.8px),
+                radial-gradient(#D8F3DC 1.6px, transparent 1.6px),
+                radial-gradient(#FDE2E4 2.2px, transparent 2.2px);
+            background-size: 28px 28px, 28px 28px, 56px 56px;
+            background-position: 0 0, 14px 14px, 7px 21px;
+        }
+        .app-shell {
+            background-color: #FFFDF7;
+            background-image: radial-gradient(#F3E5D0 1.4px, transparent 1.4px);
+            background-size: 18px 18px;
+            box-shadow: 0 18px 50px rgba(74, 59, 50, 0.14);
+        }
+        .washi-tape {
+            position: absolute;
+            top: -11px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-2.5deg);
+            width: 72px;
+            height: 20px;
+            background: rgba(255, 224, 130, 0.85);
+            border-left: 3px dotted rgba(255, 255, 255, 0.9);
+            border-right: 3px dotted rgba(255, 255, 255, 0.9);
+            border-radius: 3px;
+            box-shadow: 0 3px 6px rgba(74, 59, 50, 0.12);
+        }
+        .washi-mint { background: rgba(126, 214, 193, 0.82); transform: translateX(-50%) rotate(2.5deg); }
+        .washi-coral { background: rgba(255, 138, 147, 0.78); transform: translateX(-50%) rotate(-2deg); }
+        .washi-lav { background: rgba(201, 184, 255, 0.85); transform: translateX(-50%) rotate(2deg); }
+        .washi-sky { background: rgba(138, 208, 255, 0.82); transform: translateX(-50%) rotate(-2.8deg); }
+        .sticker-card {
+            border: 2.5px solid #4A3B32;
+            box-shadow: 0 4px 0 rgba(74, 59, 50, 0.14);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        @media print {
+            body { background: #fff !important; }
+            .app-shell { max-width: 100% !important; box-shadow: none !important; }
+            .no-print { display: none !important; }
+            article { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex justify-center items-start">
+    <div class="app-shell w-full max-w-[560px] min-h-screen border-x border-dino-brown/10 pb-16">
+        <!-- 상단 바 -->
+        <div class="sticky top-0 z-30 bg-[#FFFDF7]/95 backdrop-blur-md px-4 py-2.5 border-b-2 border-[#E63946]/20 flex items-center justify-between no-print">
+            <div class="flex items-center gap-1.5">
+                <span class="text-base">🦖</span>
+                <span class="font-jua text-xs text-[#1B4332]">2026 FC 티라노 송년회 기념관</span>
+            </div>
+            <button type="button" onclick="window.print()" class="bg-dino-mintLight hover:bg-dino-mint text-[#1B4332] font-jua text-[11px] px-3 py-1 rounded-full border-2 border-dino-brown">
+                🖨️ PDF/인쇄 저장
+            </button>
+        </div>
+
+        <!-- 헤더 -->
+        <header class="px-5 pt-6 pb-4 text-center">
+            <div class="w-24 h-24 mx-auto mb-2.5 rounded-full overflow-hidden border-[4px] border-dino-brown bg-[#1B4332] shadow-md">
+                <img src="1797469939956.png" alt="FC 티라노 앰블럼" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" class="w-full h-full object-cover">
+                <div class="hidden w-full h-full flex items-center justify-center text-4xl">🦖</div>
+            </div>
+            <h1 class="font-jua text-2xl text-dino-brown drop-shadow-[0_2px_0_#FFE082]">2026 티라노 마음 나누기</h1>
+            <p class="text-xs text-dino-brown/70 mt-1">연말시상식 최종 결과 & 롤링페이퍼 115개의 기록 (읽기 전용)</p>
+        </header>
+
+        <main class="px-4 space-y-6">
+            <!-- 1. 시상식 결과 요약 -->
+            <section class="sticker-card bg-white rounded-3xl p-5 space-y-4">
+                <h2 class="font-jua text-xl text-dino-brown text-center">🏆 2026 연말시상식 최종 결과</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                    <div class="bg-dino-yellowLight rounded-2xl p-3 border border-dino-brown/15">
+                        <div class="font-jua text-dino-brown/70">🛡️ 픽소(Fixo) MVP</div>
+                        <div class="font-jua text-base text-[#1B4332] mt-0.5">👑 정수연 (10표)</div>
+                    </div>
+                    <div class="bg-dino-mintLight rounded-2xl p-3 border border-dino-brown/15">
+                        <div class="font-jua text-dino-brown/70">⚡ 아라(Ala) MVP</div>
+                        <div class="font-jua text-base text-[#1B4332] mt-0.5">👑 오세영 (5표)</div>
+                    </div>
+                    <div class="bg-dino-lavenderLight rounded-2xl p-3 border border-dino-brown/15">
+                        <div class="font-jua text-dino-brown/70">⚽ 피보(Pivo) MVP</div>
+                        <div class="font-jua text-base text-[#1B4332] mt-0.5">👑 송지연 (6표)</div>
+                    </div>
+                    <div class="bg-dino-skyLight rounded-2xl p-3 border border-dino-brown/15">
+                        <div class="font-jua text-dino-brown/70">🧤 골레이로(Goleiro) MVP</div>
+                        <div class="font-jua text-base text-[#1B4332] mt-0.5">👑 권현지 (14표)</div>
+                    </div>
+                    <div class="bg-dino-coralLight rounded-2xl p-3 border border-dino-brown/15">
+                        <div class="font-jua text-dino-brown/70">🚀 풋살 성장왕</div>
+                        <div class="font-jua text-base text-[#1B4332] mt-0.5">👑 김은서 (9표)</div>
+                    </div>
+                    <div class="bg-dino-skyLight rounded-2xl p-3 border border-dino-brown/15">
+                        <div class="font-jua text-dino-brown/70">🎯 승태코치님 PICK 발전왕</div>
+                        <div class="font-jua text-base text-[#1B4332] mt-0.5">🏆 김은서 회원님</div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 gap-2 text-xs">
+                    <div class="bg-dino-cream rounded-2xl p-3 border border-dino-brown/15 flex justify-between items-center">
+                        <span class="font-jua">🌟 반짝반짝 신인상</span>
+                        <span class="font-jua text-dino-brown">정승진, 이소연 (👏 20회)</span>
+                    </div>
+                    <div class="bg-dino-cream rounded-2xl p-3 border border-dino-brown/15 flex justify-between items-center">
+                        <span class="font-jua">🔥 출석왕 TOP 3</span>
+                        <span class="font-jua text-dino-brown">1위 정수연(32) · 2위 정재은(28) · 3위 강유림(25)</span>
+                    </div>
+                    <div class="bg-dino-cream rounded-2xl p-3 border border-dino-brown/15 flex justify-between items-center">
+                        <span class="font-jua">😭 슬픈이별왕</span>
+                        <span class="font-jua text-dino-brown">신혜리, 장해든, 윤혜민 (😭 71 · 💖 9)</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. 검색 및 뱃지 필터 -->
+            <section class="space-y-2.5 no-print">
+                <div class="flex items-center justify-between">
+                    <h2 class="font-jua text-lg text-dino-brown">💌 마음 우체통 (총 <span id="totalCount">0</span>개)</h2>
+                    <span class="text-[11px] font-jua text-dino-brown/60">카드를 눌러 크게 보기</span>
+                </div>
+                <input id="searchInput" type="text" oninput="renderNotes()" placeholder="받는 사람, 보내는 사람, 내용 검색..." class="w-full bg-white border-2 border-dino-brown/20 rounded-2xl px-4 py-2.5 text-sm outline-none focus:border-dino-mint">
+                <div id="filterChips" class="flex gap-1.5 overflow-x-auto pb-1 no-scrollbar"></div>
+            </section>
+
+            <!-- 3. 쪽지 목록 -->
+            <section id="notesGrid" class="space-y-4"></section>
+        </main>
+    </div>
+
+    <!-- 모달 -->
+    <div id="noteModal" onclick="if(event.target.id==='noteModal') this.classList.add('hidden')" class="hidden fixed inset-0 z-50 bg-dino-brown/45 backdrop-blur-xs flex items-center justify-center p-4">
+        <div id="modalCard" class="w-full max-w-[380px] bg-white rounded-3xl p-6 border-2 border-dino-brown/20 shadow-xl relative space-y-4">
+            <button type="button" onclick="document.getElementById('noteModal').classList.add('hidden')" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/80 font-jua text-sm border border-dino-brown/15">✕</button>
+            <div>
+                <span id="modalBadge" class="inline-block bg-white/90 font-jua text-xs px-3 py-1 rounded-full border border-dino-brown/15"></span>
+                <h3 id="modalRecipient" class="font-jua text-xl text-dino-brown pt-1.5"></h3>
+            </div>
+            <p id="modalMessage" class="text-base leading-relaxed whitespace-pre-wrap"></p>
+            <div class="flex items-center justify-between pt-2 border-t border-dino-brown/10">
+                <span id="modalSender" class="font-jua text-sm text-dino-brown/80"></span>
+                <span id="modalStamp" class="text-2xl"></span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const BADGES = ['전체', '최고의 킥 ⚽', '든든한 수비 🛡️', '분위기 메이커 🎉', '성장왕 🚀', '언제나 고마워 💖', '열정 만땅 🔥'];
+        const COLOR_MAP = {
+            yellow: { bg: 'bg-dino-yellowLight', tape: '' },
+            mint: { bg: 'bg-dino-mintLight', tape: 'washi-mint' },
+            coral: { bg: 'bg-dino-coralLight', tape: 'washi-coral' },
+            lav: { bg: 'bg-dino-lavenderLight', tape: 'washi-lav' },
+            sky: { bg: 'bg-dino-skyLight', tape: 'washi-sky' }
+        };
+
+        // tyranno_2026 JSON 백업본에서 그대로 가져온 115개 쪽지
+        const NOTES = [
+            { r: "티라노", b: "최고의 킥 ⚽", m: "2026년 함께했던 모든 순간이 행복하고 즐거웠습니다. 일주일에 한번이지만 함께 땀 흘리고, 도전하며 성장할 수 있어 기쁩니다. 모두 정말 사랑합니다! \n2027년에도 화이팅!", s: "김코치", st: "🦖", c: "yellow", l: 2 },
+            { r: "세영이", b: "최고의 킥 ⚽", m: "세영아 조금 더 빨리 달려보까?", s: "정재은", st: "⚽", c: "yellow", l: 2 },
+            { r: "알럽라노", b: "열정 만땅 🔥", m: "고기냠새 풍기는 귀엽고 시끄러운 라노들", s: "익명의 티라노", st: "🦖", c: "coral", l: 1 },
+            { r: "정정정", b: "언제나 고마워 💖", m: "정씨들 오늘 송년회 안왔디\n정재은 빼고 다 혼내줄거야", s: "익명의 티라노", st: "💖", c: "coral", l: 3 },
+            { r: "애두라", b: "최고의 킥 ⚽", m: "애두라 새해 복 많이 바다~~~~", s: "익명의 티라노", st: "🦖", c: "coral", l: 1 },
+            { r: "FC 티라노 전체", b: "열정 만땅 🔥", m: "2차 ㄱㄱㄱ", s: "익명의 티라노", st: "💖", c: "coral", l: 1 },
+            { r: "소현은서야", b: "최고의 킥 ⚽", m: "언제오니?", s: "익명의 티라노", st: "🏆", c: "mint", l: 2 },
+            { r: "해든든", b: "최고의 킥 ⚽", m: "든든한 해든이 정말 든든해 널 알게 되서 너무 내 마음이 든든해...", s: "띠라노", st: "🦖", c: "yellow", l: 2 },
+            { r: "고기 많이먹는 놈들", b: "최고의 킥 ⚽", m: "술은 안먹구\n껍데기 많이먹는 애들 모임", s: "익명의 티라노", st: "💖", c: "lav", l: 2 },
+            { r: "승태코치", b: "최고의 킥 ⚽", m: "껍덱🤌🤌🤌", s: "익명의 티라노", st: "💖", c: "yellow", l: 3 },
+            { r: "코치님", b: "최고의 킥 ⚽", m: "내가 본 코치님 중에 젤 안정형👍\n항상 승승장구 하십쇼", s: "띠라노", st: "🦖", c: "yellow", l: 2 },
+            { r: "승태코치", b: "최고의 킥 ⚽", m: "껍대기 마싯나?", s: "김은서", st: "🦖", c: "yellow", l: 3 },
+            { r: "라노들아", b: "최고의 킥 ⚽", m: "담주 플랩가자 주1회씩 하자", s: "강유림", st: "💖", c: "lav", l: 103 },
+            { r: "yesone", b: "최고의 킥 ⚽", m: "가지마 캐나다 흐어어아앙...!", s: "🥰", st: "🦖", c: "yellow", l: 3 },
+            { r: "티라노 전체", b: "언제나 고마워 💖", m: "아니 이거 감동이네 진차;;;", s: "익명의 티라노", st: "🦖", c: "yellow", l: 2 },
+            { r: "수연언니", b: "언제나 고마워 💖", m: "티라노의 뿌리이자 기둥인 수연언니! 언니가 있어서 정말 든든합니다ㅎㅎ 최고의 수비🥰\n내년에도 같이 재미있게 공 차요!!!", s: "익명의 티라노", st: "🏆", c: "yellow", l: 3 },
+            { r: "해리포터", b: "언제나 고마워 💖", m: "기여운 해리ㅠㅠㅠㅠ 같이 차고 싶어ㅜㅜㅠㅠ", s: "익명의 티라노", st: "✨", c: "mint", l: 2 },
+            { r: "승진쓰", b: "최고의 킥 ⚽", m: "많이 이야기는 못해 봤지만,,, 언니 정말 재밌능 것 같아요~!! 내년에는 더 많이 같이 공 차요~!!!", s: "익명의 티라노", st: "🦖", c: "mint", l: 2 },
+            { r: "승", b: "최고의 킥 ⚽", m: "잘 가르쳐줘서 고맙승", s: "익명의 티라노", st: "🦖", c: "coral", l: 2 },
+            { r: "53", b: "언제나 고마워 💖", m: "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ바쁘다 바빠", s: "익명의 티라노", st: "✨", c: "mint", l: 9 },
+            { r: "소연님ㅎ", b: "분위기 메이커 🎉", m: "소연님이 우리 팀에 들어와서 넘 좋습니다~!! 좋은 인재 같아보여 너무 좋아요!! 내년에도 더 친해지고 더 재밌게 같이 공차요~~!!!", s: "익명의 티라노", st: "🦖", c: "coral", l: 2 },
+            { r: "승코치님~~", b: "성장왕 🚀", m: "많이 답답하겠지만 내년도 잘 부탁드립니다!!!\n많이 뭐라고 해주세여~~ 화이팅~!!", s: "익명의 티라노", st: "⚽", c: "lav", l: 1 },
+            { r: "세영아", b: "최고의 킥 ⚽", m: "쪽찌 쓰느라 바빠보이네", s: "익명의 티라노", st: "🦖", c: "yellow", l: 201 },
+            { r: "혜리언니", b: "분위기 메이커 🎉", m: "나는 언니 못 보내,,,,,,😭😭\n언니랑 공 차는 거 너무 즐거웠는데,,,\n반드시 건강해져서 돌아와야만 해요,,,,", s: "익명의 티라노", st: "✨", c: "mint", l: 2 },
+            { r: "선생님께", b: "열정 만땅 🔥", m: "선생님 2027년에도 잘 알려주세요 맨날 달라졌다 열심히하겠다라는 말 지겨우실 수 있겠지만요 그래도 한번 믿어보시소 .. 늘 최고로 감사드립니다 🎄", s: "익명의 티라노", st: "🏆", c: "lav", l: 2 },
+            { r: "오세영", b: "최고의 킥 ⚽", m: "나도 너 너무 좋아💚", s: "익명의 티라노", st: "🦖", c: "yellow", l: 5 },
+            { r: "예원쓰~~", b: "분위기 메이커 🎉", m: "언니 너무 웃겨!!\n자주 나오면 좋겠어요~~!! 정말 좋은 것에 서있어서 잘 보이고 좋아요!!\n새해에 더 재밌게 같이 공 차요🥰👍", s: "익명의 티라노", st: "🎄", c: "coral", l: 1 },
+            { r: "티라노", b: "언제나 고마워 💖", m: "너무너무 자랑스러운 나의 티라노야 앞으로도 결과보단 서로를 우선으로 볼 차자\n난 정말 이기고 싶지만 티라노를 더 지키고 싶어!\n나의 자부심 티라노야 사랑해!!", s: "익명의 티라노", st: "🦖", c: "mint", l: 36 },
+            { r: "승코님", b: "최고의 킥 ⚽", m: "전적으로 따를게요\n저를 쏘니로 만들어주새요", s: "익명의 티라노", st: "🦖", c: "sky", l: 3 },
+            { r: "조은진", b: "분위기 메이커 🎉", m: "분위기 메이커로 태어난 사람! 감사합니다♡", s: "익명의 티라노", st: "🦖", c: "yellow", l: 3 },
+            { r: "소현아", b: "언제나 고마워 💖", m: "나는 너가 정말 좋아🥰\n그냥 마음이 편해져~~~\n드리블도 잘하고 수비도 잘하고~!!!\n내년에는 우리 발 잔뜩 맞춰서 재밌게 공 차보자~~!!", s: "익명의 티라노", st: "💖", c: "sky", l: 3 },
+            { r: "유림언니", b: "언제나 고마워 💖", m: "늘 챙겨줘서 감사해요🥹🥹 나는 언니랑 친하다고 생각해요!!!!!!!! 언니랑 노는 거 너무 재밌어요~ 새해에는 같이 공도 재밌게 차고 보드게임도 많이많이 해요~~~!!!", s: "익명의 티라노", st: "💖", c: "mint", l: 4 },
+            { r: "은서야", b: "열정 만땅 🔥", m: "티라노의 운영진이 너라서 참 든든해~~\n진짜 잠깐 사이에 왕왕 성장한 너를 보면 자극을 많이 받아!! 새해에도 같이 재밌게 공차자~~!!", s: "익명의 티라노", st: "⚽", c: "yellow", l: 3 },
+            { r: "해든쓰", b: "언제나 고마워 💖", m: "저의 핸드볼 메이트🥹 든든한 수비 커버 해든 언니,,,,\n가지마,,,,,", s: "익명의 티라노", st: "🏆", c: "mint", l: 2 },
+            { r: "중년삐🥰", b: "분위기 메이커 🎉", m: "최고의 외주업체 오락부장이었는데 정직원이 되어 너무너무 뿌듯합니다ㅎㅎ 이런 멋진 일들도 뚝딱 만들어줘서 티라노 너무 즐거워용~!! 새해에도 다치지말고 재밌게 공 차요~~!!", s: "익명의 티라노", st: "🦖", c: "lav", l: 2 },
+            { r: "지연 언니", b: "최고의 킥 ⚽", m: "언니랑 뛰면 골을 잘 넣어줘서 너무 재밌어요~~!! 플랩 해비유저 내년에도 같이 재밌게 공차요~!! 제가 좀더 발전해서 기깔나는 어시 드려볼게용~", s: "익명의 티라노", st: "🏆", c: "yellow", l: 2 },
+            { r: "재은", b: "언제나 고마워 💖", m: "내 빠른 하차 메이트👍\n언니가 있어서 내 서울 생활 너무 즐거워~ 친구 없어서 보드게임은 못 할줄 알았는데~\n내년에도 공 열심히 차자~~~", s: "익명의 티라노", st: "💖", c: "lav", l: 2 },
+            { r: "현지쓰", b: "언제나 고마워 💖", m: "팀을 생각하는 마음씨가 정말 좋습니다,,,ㅎㅎ 아픈데도 멋지게 골레이로도 해주고,, 강철 발목이 되면 피보 또한 기대가 됩니다~ 2027도 잘 부탁드려용~", s: "익명의 티라노", st: "⚽", c: "mint", l: 2 },
+            { r: "FC 티라노 전체", b: "열정 만땅 🔥", m: "다들 친절하게 대해주셔서 넘 감사해용! 신년에도 잘 부탁드립니닷!!", s: "익명의 티라노", st: "🦖", c: "yellow", l: 3 },
+            { r: "담임쌤", b: "분위기 메이커 🎉", m: "여고 담임미 있으신 승태코치님\n순둥이 담임쌤에서 흑화 중이신 코치님\n올해 감사했습니다\n내년에도 잘 부탁드려요\n말 잘들을게요!!!", s: "익명의 티라노", st: "🦖", c: "lav", l: 3 },
+            { r: "티라노들아", b: "열정 만땅 🔥", m: "보드게임 동호회 만들자\n교환독서 동호회 만들자\n날 풀리면 등산 가자", s: "너희랑 모든 취미를 함께 하고 싶은 사람이", st: "💖", c: "yellow", l: 22 },
+            { r: "정승진", b: "언제나 고마워 💖", m: "언니랑 풋살 많이 많이 대따 많이 하고 싶어요🫶", s: "익명의 티라노", st: "🦖", c: "yellow", l: 6 },
+            { r: "곽튜브", b: "분위기 메이커 🎉", m: "곽씨 집안 딸래미가 너무 예뻐", s: "곽곽디라라", st: "🦖", c: "mint", l: 5 },
+            { r: "승태코치님", b: "분위기 메이커 🎉", m: "한 해 꽉 채워 보내신 코치님\n27년도 잘 부탁드립니다 !!!!", s: "익명의 티라노", st: "🏆", c: "coral", l: 3 },
+            { r: "이소연", b: "분위기 메이커 🎉", m: "점잖은 어린이같은 편", s: "익명의 티라노", st: "🎄", c: "yellow", l: 8 },
+            { r: "째니", b: "최고의 킥 ⚽", m: "티라노 제니 \n보드게임 같이 하자 \n널 됴아해", s: "제니보다 재니", st: "💖", c: "yellow", l: 4 },
+            { r: "김ㅇ원 고발한다", b: "분위기 메이커 🎉", m: "너 왜 요즘 안보여? 출석률 당장 높여\n보고싶어", s: "익명의 티라노", st: "✨", c: "sky", l: 5 },
+            { r: "장해든", b: "최고의 킥 ⚽", m: "뒷플랩 금지. 우리랑도 하자 플랩\n제발 돌아와. 계약서 써. 인감도장 찍어. 온다고 해.", s: "익명의 티라노", st: "💖", c: "yellow", l: 6 },
+            { r: "김은서", b: "열정 만땅 🔥", m: "니가 조아 김은서\n풋살천재", s: "익명의 티라노", st: "⚽", c: "lav", l: 7 },
+            { r: "써니든", b: "언제나 고마워 💖", m: "운영진으로 콩가루 될뻔한 티라노 일으켜 세워주고 시간&마음 다 써주고 근데 그런 너에게 대회때 야랄해서 눈물흘리게 한 나 최대반성하고 있으니까 돌아와줘 반더시", s: "못난늙티", st: "✨", c: "sky", l: 32 },
+            { r: "정수연", b: "최고의 킥 ⚽", m: "지난 친선 유일한 1골\n타고난 골잡이", s: "익명의 티라노", st: "🦖", c: "yellow", l: 13 },
+            { r: "코치님", b: "언제나 고마워 💖", m: "티라노 포기하는 코치 있는가? 탕\n또 있는가? 없군\n2027 티라노 우승 가는 수밖에 없군", s: "익명의 티라노", st: "🦖", c: "yellow", l: 19 },
+            { r: "정재은", b: "성장왕 🚀", m: "정: 정재은\n재: 재은\n은: 퀸카", s: "익명의 티라노", st: "🦖", c: "coral", l: 10 },
+            { r: "강유림", b: "열정 만땅 🔥", m: "멋있는 사람=강유림", s: "익명의 티라노", st: "🦖", c: "yellow", l: 11 },
+            { r: "조은진", b: "언제나 고마워 💖", m: "난 언니가 증말루 너무 좋아 진짜 그냥 다 좋아!!!!", s: "익명의 티라노", st: "💖", c: "yellow", l: 14 },
+            { r: "장해든", b: "언제나 고마워 💖", m: "돌아올거지? 그치? 난 믿어? 믿는다?\n안오면 쫒아간다?", s: "익명의 티라노", st: "⚽", c: "yellow", l: 15 },
+            { r: "예워나아악!!!!", b: "성장왕 🚀", m: "강철멘탈인 예원 너무 멋있어 우리 티라노한테 너무 필요한 인재야 늘 고마워!", s: "익명의 티라노", st: "🏆", c: "yellow", l: 14 },
+            { r: "티라노 전원", b: "언제나 고마워 💖", m: "너무 좋아해요 티라노💕 계속해서 즐겁게 열정적으로 같이 풋살하고 싶어요.\n2027년은 우승의 즐거움도 느껴봅시다", s: "익명의 티라노", st: "🦖", c: "yellow", l: 15 },
+            { r: "듀...소연", b: "성장왕 🚀", m: "당신은 기염둥이같아요\n친하게 지내요 우리 ㅎㅎ\n이따 봅시댱", s: "익명의 티라노", st: "🎄", c: "lav", l: 18 },
+            { r: "중년삐", b: "분위기 메이커 🎉", m: "수영x 러닝x 풋살o\n풋살에 집중하는 2027되어주세요\n사랑합니다", s: "익명의 티라노", st: "🎄", c: "sky", l: 9 },
+            { r: "곽곽디라라", b: "든든한 수비 🛡️", m: "너 비3아님", s: "익명의 티라노", st: "💖", c: "yellow", l: 8 },
+            { r: "수연", b: "든든한 수비 🛡️", m: "언니만큼 잘하고 싶다 당신을 질투해\n아니 당신을 좋아해.,, ㅠ \n소중한 티라노의 정신적 지주\n내년에도 당신만 따라갈게요", s: "익명의 티라노", st: "💖", c: "yellow", l: 10 },
+            { r: "재은", b: "분위기 메이커 🎉", m: "나도 할래 보드게임...", s: "익명의 티라노", st: "💖", c: "coral", l: 11 },
+            { r: "현지", b: "열정 만땅 🔥", m: "현디 이제 슬슬 같이 뛸 수 있어서 넘 좋당 \n내년에도 재밌게 잘 차자 글구 쪼끔 친해진 것 같아서 기분이 조으당ㅎㅎ", s: "익명의 티라노", st: "✨", c: "sky", l: 11 },
+            { r: "은서", b: "열정 만땅 🔥", m: "우리 보석 같은 막내 은서\n이번엔 뉴녕진까지 되서 막둥이 어깨에 짐이 많네\n완벽주의 성격에 너무 많이 힘들진 않을지 걱정도 되구 근데 은서가 티라노를 사랑하는 마음으로 너무너무 잘해가고 있다고 생각해 늘 고마운 마음이당\n은서와 함께여서 내년엔 더 발전된 티라노가 있을 것 같아 앞으로도 잘 부탁해", s: "익명의 티라노", st: "💖", c: "sky", l: 12 },
+            { r: "좐진", b: "분위기 메이커 🎉", m: "언니가 있어서 웃으면서 볼 찰 수 있는 것 같아요 앞으로도 깔깔풋살 같이해요 🩷👵", s: "젠지삐", st: "✨", c: "lav", l: 8 },
+            { r: "유림", b: "언제나 고마워 💖", m: "입단 후 낯설어하는 나에게 가장 많이 웃어주고 눈맞춰주고 이야기를 걸어주어 정말 고마워 따뜻한 유림이 덕분에 잘 적응할 수 있었던 것 같아\n앞으로도 재밌는 시간 같이 많이 보내자 \n널 조아해...", s: "익명의 티라노", st: "✨", c: "mint", l: 8 },
+            { r: "53", b: "최고의 킥 ⚽", m: "티라노 희망편 세영이 \n언냐들이랑 같이 공차줘서 고마워\n더 윽박질러줘 열씨미 따라갈게 \n내년에도 같이 재밌게 공차자 ㅅㄹㅎ", s: "익명의 티라노", st: "🦖", c: "yellow", l: 8 },
+            { r: "All 라노", b: "언제나 고마워 💖", m: "항상 즐겁게 풋살하는 그녀들을 진심으로 사랑해 💚", s: "익명의 티라노", st: "🦖", c: "mint", l: 7 },
+            { r: "야르소연", b: "열정 만땅 🔥", m: "자주 보자 소연아 우리 팀 온 걸 환영해🤭🤭", s: "익명의 티라노", st: "💖", c: "coral", l: 14 },
+            { r: "정승진", b: "분위기 메이커 🎉", m: "탁구 한 판 뜨자", s: "익명의 티라노", st: "🎄", c: "coral", l: 8 },
+            { r: "오세영", b: "든든한 수비 🛡️", m: "절대 절대 다치지 말고 다른 팀 구경도 하지말고 티라노만 봐 알았지~♡", s: "익명의 티라노", st: "💖", c: "coral", l: 10 },
+            { r: "중년삐", b: "분위기 메이커 🎉", m: "나만의 코미디언 \n언니가 레슨 오기만을 기다려", s: "익명의 티라노", st: "💖", c: "coral", l: 9 },
+            { r: "송지연", b: "열정 만땅 🔥", m: "언니 맨날 백수 하삼 \n맨날 같이 풋살하구 점점 발 맞아간다는게 넘 조아 앞으로도 같이 많이많이 하자~!", s: "익명의 티라노", st: "✨", c: "sky", l: 9 },
+            { r: "소현", b: "성장왕 🚀", m: "너 풋살재능있어", s: "익명의 티라노", st: "⚽", c: "mint", l: 10 },
+            { r: "티라노여러분", b: "언제나 고마워 💖", m: "마음 나누기 화기애애하네요ㅜㅜ\n티라노 첨 들어왔을때 다들 너무 웃겨서 개그욕심남..\n우리 모두 다치지말고 앞으로도 티라노 쭉쭉쭉~🦖내년엔 더 친해져용 대회 우승까지!\n티라노 여러분 메리크리스마스~~🎄", s: "익명의 티라노", st: "🎄", c: "yellow", l: 10 },
+            { r: "오세영", b: "언제나 고마워 💖", m: "오세영아 우리랑 풋살해줘서 고마어 \n아픙로도 같이하자 도망가지마", s: "익명의 티라노", st: "💖", c: "yellow", l: 8 },
+            { r: "이리오세영", b: "분위기 메이커 🎉", m: "오 : 오늘도 내일도\n세 : 세영이는\n영 : 영원히 티라노야 🦖", s: "익명의 티라노", st: "🦖", c: "yellow", l: 9 },
+            { r: "윤교수님", b: "열정 만땅 🔥", m: "아낌없는 사랑으로 티라노를 쑥쑥 자라게 해준 혜민\n부자돼서 맛있는 거 사달라고 겨우 놓아준다… 우린 여기 있을게… 언제든지 돌아와!!", s: "익명의 티라노", st: "✨", c: "yellow", l: 15 },
+            { r: "예옹 예오옹", b: "성장왕 🚀", m: "몸은 종이지만 멘탈은 강철\n잘한다잘한다 하면 더 잘하는 김예오옹\n앞으로도 함께하자 종이즈 버리지마 티라노 버리지마", s: "익명의 티라노", st: "🦖", c: "yellow", l: 10 },
+            { r: "해든님", b: "열정 만땅 🔥", m: "티라노에 들어왔을 때 많이많이 챙겨줘서 고마워요💖\n해든 없는 티라노... 팥없는 붕어빵...🐠", s: "익명의 티라노", st: "💖", c: "yellow", l: 13 },
+            { r: "지연쏭", b: "열정 만땅 🔥", m: "사실 팀 나눌때마다 언니랑 같은 팀되고 싶었어\n언니만 알아... 쉿.. 비밀...", s: "익명의 티라노", st: "💖", c: "lav", l: 9 },
+            { r: "곽곽디라라", b: "성장왕 🚀", m: "우린 플레이가 참 비슷하다지…\n우리 함께 자신감을 가지고 플레이하면 좋겠다지..\n처음 들어왔을 때 팀에 애정없던 곽씨는 어디가고 티라노만 바라보는 당신이 좋아.. 너무너무 소중합니다", s: "익명의 티라노", st: "🦖", c: "yellow", l: 16 },
+            { r: "장해든", b: "성장왕 🚀", m: "D-104", s: "정떤여자", st: "⚽", c: "sky", l: 14 },
+            { r: "소현언니", b: "언제나 고마워 💖", m: "전부터 언니랑 친해지고 싶었어요\n언니 볼 정말 잘 차는데 주눅들지 말아요\n언니는 최고에요 🩶🩶", s: "동생", st: "✨", c: "sky", l: 19 },
+            { r: "정 수자 연자 님께", b: "든든한 수비 🛡️", m: "정 수자 연자 선생님께..\n선생님의 손가락에 팀의 운동이 달려있습니다.. 이 부담감을 나누고 싶지만서도 .. 세상이 너무 빨라 쫓아가기 바쁘네요 ..\n선생님의 수비와 선생님의 멘탈과 선생님의 턴을 언제나 존경하고 있습니다\n사랑합니다..", s: "그녀의 제자", st: "💖", c: "lav", l: 16 },
+            { r: "금서", b: "분위기 메이커 🎉", m: "은서야 정말 너가 있어서 얼마나 든든하고 마음이 편한지 모르겠다. 이제 뒷풋살 줄이고 공개풋살 같이 하자 알라쀼 뽀뽀쪽 👵🩷 널 정말 많이 애정한단다 너가 있어서 토욜이 더 즐거워졌어 🎶", s: "파이이모", st: "⚽", c: "sky", l: 15 },
+            { r: "오세영가세영이리오세영", b: "최고의 킥 ⚽", m: "나애 지하철 메이트 🩵🚊지하철 탈 때 나 있나 없나 보는거 다 알아 사실 내가 그래 바쁜거 얼른 끝내고 우리 옆집으로 이사오도록 💗 다치지말고 백살까지 볼 차자 ⚽️💭", s: "야호", st: "🎄", c: "mint", l: 19 },
+            { r: "권 지미집", b: "언제나 고마워 💖", m: "부상 제발 no\n헤어스타일은 cute\n포에버 함께 yes", s: "💨💨", st: "⚽", c: "lav", l: 15 },
+            { r: "혜리 맥과이어", b: "언제나 고마워 💖", m: "인간 자체가 귀여운 인작귀 티라노 치이카와 혜리걸 \n돌아올거라고 믿어 \n진정한 웃수저 큐티수저 보고만 있어도 기분 좋아지는 노랑나비같은 혜리야 2027 건강하자", s: "익명의 티라노", st: "🦖", c: "yellow", l: 15 },
+            { r: "애옹킴", b: "성장왕 🚀", m: "애옹 애옹 애옹이 노래를 한다 \n집 앞 풋살 두고서 어디 멀리서 하느냐 \n자주 보고 싶은 귀염애옹아 \n널 마니 됴아한단다", s: "💩", st: "🦖", c: "lav", l: 13 },
+            { r: "정승진", b: "열정 만땅 🔥", m: "풋살 실력 승진기원\n정대리 정과장 정차장 정부장 정이사 정상무 정전무 정대표 정장관 정대통령 정마크주커버그 정일론머스크 정승진!!!!!!!!!!!!!!!!!!!!!!!!!", s: "💩", st: "💖", c: "mint", l: 15 },
+            { r: "강유림", b: "든든한 수비 🛡️", m: "눈썹이 참 예뻐요 든든해요 국밥수비\n언제까지나 최강의 티라노 수비진이 되어죠 \n유림슨리버 ~", s: "💩", st: "✨", c: "yellow", l: 15 },
+            { r: "유림언니", b: "최고의 킥 ⚽", m: "당신의 슛, 당신의 유머, 당신의 조롱, 당신의 몸싸움, 당신의 과감한 라지티츄선언을 참 좋아합니다", s: "익명의 티라노", st: "🦖", c: "mint", l: 16 },
+            { r: "혜민씨", b: "언제나 고마워 💖", m: "꿈꾸던 탈티라노가 되었나요 ㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠ안돼 못보내 돌아와 까망강쥐 키우는 화이트냥이", s: "💩", st: "💖", c: "coral", l: 18 },
+            { r: "정수연", b: "언제나 고마워 💖", m: "언니 없인 나 못 살아", s: "익명의 티라노", st: "🦖", c: "mint", l: 15 },
+            { r: "김은서", b: "언제나 고마워 💖", m: "은더야 됴아해\n카리스마 막내 검은 고양이 실력은 안 막내 첫째네\n다른 팀 가면 주거", s: "💩", st: "💖", c: "coral", l: 16 },
+            { r: "승진님", b: "성장왕 🚀", m: "얼큰 먹읍시다", s: "익명의 티라노", st: "🦖", c: "mint", l: 17 },
+            { r: "세영이", b: "든든한 수비 🛡️", m: "열심히 수비할 때 가장 뽀뽀해주고싶은 여자 1위", s: "익명의 티라노", st: "🦖", c: "coral", l: 15 },
+            { r: "송지연", b: "성장왕 🚀", m: "뒷풋살해서 실력 오른거 열받아\n하지만 우리 팀의 최강 빠따 킥\n성실참여 조아 지각해서 팀에 기여하는것도 조아 히히", s: "💩", st: "✨", c: "yellow", l: 15 },
+            { r: "김은서", b: "성장왕 🚀", m: "어이오이 몇 없는 티라노의 거친여자. 너가 있어 티라노가 굴러간다!", s: "익명의 티라노", st: "🦖", c: "sky", l: 15 },
+            { r: "티라노놈들", b: "성장왕 🚀", m: "바쁜 2030 여성들이 토욜마다 모여 공을 차는 기적;; 내년에도 함께 하자~~ 노 스트레스 예스 풋살 ~~~~", s: "익명의 티라노", st: "🎄", c: "coral", l: 21 },
+            { r: "정재은", b: "열정 만땅 🔥", m: "좋은 팀을 만들기 위해 누구보다 노력하는 재은이야 올해도 고생했고 내년엔 더 튼튼한 발목으로 오래 뛰어보자!", s: "익명의 티라노", st: "🏆", c: "mint", l: 13 },
+            { r: "혜리", b: "열정 만땅 🔥", m: "삐약삐약 혜리\n종종종 혜리\n어린 녀석들 장난도 다 받아주는 혜리\n보내기 싫지만.. 다 나으면 우리에게 돌아와요\n항상 밝게 운동해줘서 고마웠어요!!!", s: "익명의 티라노", st: "✨", c: "lav", l: 13 },
+            { r: "소연님", b: "열정 만땅 🔥", m: "티라노가 어려워질 때 생글생글 웃는 얼굴로 찾아오신 소연님 너무 감사할 따름..\n앞으로도 티라노랑 즐겁게 볼 차요!\n저희가 더 재밌게 해드릴게요 🎶🕺💃", s: "익명의 티라노", st: "✨", c: "lav", l: 20 },
+            { r: "정승진님", b: "성장왕 🚀", m: "쭈뼛쭈뼛 고기 드시고 가던 승진씨\n좀 바쁘시지만 은근히 티라노 좋아하는 승진씨\n큰 잠재력을 숨기고 있는 것 같은 승진씨\n티라노랑 오래 볼차요! 내년 우리의 목표에 승진님이 꼭 필요합니다!\n티라노 💚 승진", s: "익명의 티라노", st: "🦖", c: "lav", l: 11 },
+            { r: "중년피보", b: "분위기 메이커 🎉", m: "어떻게 첫째가 분위기 메이커!\n항상 밝고 열정적으로 참여하는 중년피보 너무 소중합니다\n수영으로 가버린 그 마음 내년에 내가 되찾아 오겠어.\n내년에 당신. 출석률 높일 준비해.", s: "익명의 티라노", st: "✨", c: "lav", l: 11 },
+            { r: "권도비", b: "든든한 수비 🛡️", m: "우리의 전봇대 피보\n골레를 너무 잘하는 바람에 대회 때마다 골레 시키는 게 마음이 쓰인다..\n그럼에도 팀을 위해 몸 아끼지 않고 뛰어줘서 더 미안하고 고맙다..!!\n어서 완전 회복해서 우리팀 피보의 힘을 보여줘!", s: "익명의 티라노", st: "💖", c: "lav", l: 11 },
+            { r: "수연", b: "든든한 수비 🛡️", m: "히히 웃는 얼굴에 기욘나쎈 첫째언니..\n수비적으로도 정신적으로도 우리팀의 기둥이 아닐까 싶군요\n늘 묵묵하게 당연하게 티라노여서 고마워요!!", s: "익명의 티라노", st: "💖", c: "lav", l: 12 },
+            { r: "세영", b: "든든한 수비 🛡️", m: "몸을 아끼지 않는 수비\n목을 아끼지 않는 콜링\n수줍게.. 있다가 운동만 하면 다른 자아가 나오는 세영씨 항상 묵묵히 팀 생각해 주어서 고마워요!! 어디 도망갈 생각마", s: "익명의 티라노", st: "💖", c: "lav", l: 12 },
+            { r: "정재은", b: "언제나 고마워 💖", m: "우리팀의 실세 정.재.은 .. 부상 복귀 후에 많이 두려웠을텐데도 늘 적극적이고 열정적으로 임해주는 재은양 팀에게 있어 너무너무 귀하고 소중합니다\n요즘 폼이 좀 올랐던데.. 같이 저 위로 올라가자 🦖↗️↗️↗️", s: "익명의 티라노", st: "💖", c: "lav", l: 11 },
+            { r: "해든", b: "열정 만땅 🔥", m: "늘 적극적이고 긍정적으로 운동해준 해든 덕분에 우리팀 분위기가 좋을 수 있었다고 생각합니다\n장해든 6개월 뒤에 만나. 다른 팀 어디서도 보지말자. 조심해.", s: "익명의 티라노", st: "🏆", c: "mint", l: 12 },
+            { r: "송지연님", b: "최고의 킥 ⚽", m: "지연님이 어느 시점부터 비로소 팀에 마음을 둔 것 같아 팀원으로서 많이 기쁘고 뿌듯합니다\n앞으로도 즐겁게 공 차요! 당신의 슛은 최고야!", s: "익명의 티라노", st: "🦖", c: "yellow", l: 13 },
+            { r: "안양천구장", b: "언제나 고마워 💖", m: "구장아, 내년엔 제발 수월히 예약되어주길 바라고 컨디션을 꼬옥 유지해주길 바라고 아무쪼록 우리랑 매주 잘 해보자 ~~~", s: "구장 헌터", st: "💖", c: "mint", l: 11 },
+            { r: "FC 티라노 전체", b: "언제나 고마워 💖", m: "2026년 한 해 동안 매주 토요일마다 함께 뛰어줘서 정말 고마워요! 내년에도 다치지 말고 재밌게 공 차요 크앙~ 🦖⚽", s: "운영진 일동", st: "🎄", c: "mint", l: 13 }
+        ];
+
+        let activeFilter = '전체';
+
+        function escapeHtml(str) {
+            return String(str || '').replace(/[&<>"']/g, s => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[s]));
+        }
+
+        function renderFilters() {
+            document.getElementById('filterChips').innerHTML = BADGES.map(b => `
+                <button type="button" onclick="activeFilter='${b}'; renderFilters(); renderNotes();" class="shrink-0 font-jua text-xs px-3 py-1.5 rounded-full border-2 border-dino-brown ${activeFilter === b ? 'bg-dino-brown text-white' : 'bg-white text-dino-brown'}">${b}</button>
+            `).join('');
+        }
+
+        function renderNotes() {
+            const q = document.getElementById('searchInput').value.trim().toLowerCase();
+            const list = NOTES.filter(n => {
+                const matchBadge = activeFilter === '전체' || n.b === activeFilter;
+                const matchQ = !q || n.r.toLowerCase().includes(q) || n.s.toLowerCase().includes(q) || n.m.toLowerCase().includes(q);
+                return matchBadge && matchQ;
+            });
+            document.getElementById('totalCount').textContent = list.length;
+            document.getElementById('notesGrid').innerHTML = list.map((n, idx) => {
+                const col = COLOR_MAP[n.c] || COLOR_MAP.yellow;
+                return `
+                    <article onclick="openModal(${NOTES.indexOf(n)})" class="${col.bg} rounded-3xl p-5 border-2 border-dino-brown/20 shadow-sm relative cursor-pointer mt-2">
+                        <div class="washi-tape ${col.tape}"></div>
+                        <div class="flex items-start justify-between gap-2 mb-2">
+                            <div>
+                                <span class="inline-block bg-white/85 font-jua text-[10px] px-2.5 py-0.5 rounded-full border border-dino-brown/15 mb-1">${escapeHtml(n.b)}</span>
+                                <h3 class="font-jua text-base text-dino-brown">To. ${escapeHtml(n.r)}</h3>
+                            </div>
+                            <span class="text-xl">${n.st}</span>
+                        </div>
+                        <p class="text-sm text-dino-brown leading-relaxed whitespace-pre-wrap mb-3">${escapeHtml(n.m)}</p>
+                        <div class="flex items-center justify-between pt-2 border-t border-dino-brown/10">
+                            <span class="font-jua text-xs text-dino-brown/75">- From. ${escapeHtml(n.s)}</span>
+                            <span class="bg-white/90 rounded-full px-2.5 py-0.5 text-xs font-jua border border-dino-brown/15">💖 ${n.l}</span>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function openModal(i) {
+            const n = NOTES[i];
+            if (!n) return;
+            const col = COLOR_MAP[n.c] || COLOR_MAP.yellow;
+            document.getElementById('modalCard').className = `w-full max-w-[380px] ${col.bg} rounded-3xl p-6 border-2 border-dino-brown/20 shadow-xl relative space-y-4`;
+            document.getElementById('modalBadge').textContent = n.b;
+            document.getElementById('modalRecipient').textContent = 'To. ' + n.r;
+            document.getElementById('modalMessage').textContent = n.m;
+            document.getElementById('modalSender').textContent = '- From. ' + n.s;
+            document.getElementById('modalStamp').textContent = n.st;
+            document.getElementById('noteModal').classList.remove('hidden');
+        }
+
+        renderFilters();
+        renderNotes();
+    </script>
+</body>
+</html>
